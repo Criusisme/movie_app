@@ -1,0 +1,6 @@
+# Ignore dependencies and environment files
+node_modules/
+.env
+dist/
+target/
+build/
